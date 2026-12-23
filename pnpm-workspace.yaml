@@ -1,2 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
 catalog:
+  "@effect/tsgo": ^0.79.0
+  oxfmt: ^0.84.0
   turbo: ^2.11.17
+  typescript: ^7.1.2
