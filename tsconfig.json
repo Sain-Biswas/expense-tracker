@@ -1,26 +1,46 @@
 {
   "$schema": "https://www.schemastore.org/tsconfig",
+
   "compilerOptions": {
-    "module": "nodenext",
-    "target": "esnext",
-    "sourceMap": true,
-    "declaration": true,
-    "declarationMap": true,
-    "noUncheckedIndexedAccess": true,
+    /* Type Checking */
+    "allowUnreachableCode": false,
     "exactOptionalPropertyTypes": true,
-    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedIndexedAccess": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true,
-    "noPropertyAccessFromIndexSignature": true,
     "strict": true,
-    "jsx": "react-jsx",
-    "verbatimModuleSyntax": true,
-    "isolatedModules": true,
+
+    /* Modules */
+    "allowImportingTsExtensions": true,
     "noUncheckedSideEffectImports": true,
-    "moduleDetection": "force",
+    "resolveJsonModule": true,
+
+    /* Emit */
+    "declaration": true,
+    "declarationMap": true,
+    "noEmit": true,
+    "sourceMap": true,
+
+    /* JavaScript Support */
+    "allowJs": true,
+    "checkJs": true,
+
+    /* Interop Constraints */
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+
+    /* Language and Environment */
+    "jsx": "react-jsx",
+
+    /* Completeness */
     "skipLibCheck": true,
+
+    /* Editor Support */
     "plugins": [
       {
         "name": "@effect/language-service"

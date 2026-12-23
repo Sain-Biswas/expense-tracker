@@ -1,2 +1,5 @@
 node_modules
 .turbo/
+.vscode/*
+!.vscode/settings.json
+notes.md
