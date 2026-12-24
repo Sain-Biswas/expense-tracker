@@ -1,0 +1,19 @@
+{
+  "$schema": "https://www.schemastore.org/tsconfig",
+
+  "extends": "../../tsconfig.json",
+
+  "compilerOptions": {
+    "module": "esnext",
+    "target": "esnext",
+
+    "lib": ["esnext"],
+
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+
+    "paths": {
+      "~/*": ["./src/*"]
+    }
+  }
+}
