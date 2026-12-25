@@ -2,11 +2,16 @@ packages:
   - "apps/*"
   - "packages/*"
 
+allowBuilds:
+  esbuild: set this to true or false
+
 catalog:
+  "@effect/platform-node": ^4.2.2
   "@effect/tsgo": ^0.79.0
   "@types/node": ^26.6.12
-  effect: ^4.2.1
+  effect: ^4.2.2
   oxfmt: ^0.84.0
   tsdown: ^0.23.11
+  tsx: ^4.23.16
   turbo: ^2.11.17
   typescript: ^7.1.2

@@ -1,6 +1,6 @@
-import { Effect, Console } from "effect";
+import { HttpApi } from "effect/http-api";
+import { PaymentMethodsGroup } from "~/routes/payment-methods";
 
-const program = Console.log("Hello, World!");
-
-// @ts-expect-error
-const result = Effect.runSync(program);
+export const ApiContract = HttpApi.make("ExpenseTracker")
+  .add(PaymentMethodsGroup)
+  .prefix("/api");
